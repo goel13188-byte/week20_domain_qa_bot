@@ -1,0 +1,11 @@
+
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+chromadb
+pypdf
+python-dotenv
+gradio
+sentence-transformers
+scikit-learn
